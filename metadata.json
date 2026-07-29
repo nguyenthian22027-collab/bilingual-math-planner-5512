@@ -1,0 +1,6 @@
+{
+  "name": "Bilingual Math Planner 5512",
+  "description": "Hỗ trợ giáo viên soạn kế hoạch bài dạy Toán song ngữ Anh - Việt chuẩn Công văn 5512 sử dụng AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
